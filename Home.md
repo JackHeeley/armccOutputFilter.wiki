@@ -1,6 +1,6 @@
 # Welcome to the armccOutputFilter wiki!
 
-## # Getting started with armccOutputFilter
+## Getting started with armccOutputFilter
 
 **Step 1:** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
 
